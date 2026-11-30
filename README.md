@@ -28,3 +28,5 @@ Improving problem-solving and logical thinking.
 Exploring modern development tools and technologies.
 
 Learning from mistakes and continuously improving.
+## Location
+- Migori-Kenya
